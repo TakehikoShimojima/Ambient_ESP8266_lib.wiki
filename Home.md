@@ -1,4 +1,4 @@
-# IoTクラウドサービス「Ambient」のArduinoライブラリー
+# AmbientのArduinoライブラリー
 
 [IoTクラウドサービス「Ambient」](https://ambidata.io)のArduinoライブラリーです。
 
