@@ -33,11 +33,15 @@ Ambientに送信するデーターをパケットに設定します。Ambientで
 
     #include “Ambient.h”
     bool Ambient::set(int field, char * data);
+    bool Ambient::set(int field, int data);
+    bool Ambient::set(int field, double data);
 
 ### 引数
 
     int field;       // 何種類目のデーターか示す数値。1から8が指定できます。
     char * data;     // 送信する数値を文字列にしたもの。
+    int data;        // 数値はintまたはdouble型で渡すこともできます。
+    double data;
 
 ### 戻り値
 
