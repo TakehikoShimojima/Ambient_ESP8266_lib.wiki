@@ -97,6 +97,7 @@ begin()で指定したチャネルに複数件のデーターをまとめて送�
 
 ### 構文
 
+    #include “Ambient.h”
     int Ambient::bulk_send(char * buf);
 
 ### 引数
@@ -141,6 +142,7 @@ begin()で指定したチャネルに保存された全てのデーターを削�
 
 ### 構文
 
+    #include “Ambient.h”
     bool Ambient::delete_data(const char * userKey);
 
 ### 引数
